@@ -1,3 +1,4 @@
+package ex011;
 
 import java.util.Scanner;
 
