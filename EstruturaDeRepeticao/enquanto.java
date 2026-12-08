@@ -6,14 +6,15 @@ public class enquanto {
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int contador = 0;
+        int soma = 0;
         int v = sc.nextInt();
 
         while (v != 0) {
-            contador += v;
+            soma += v;
+            v = sc.nextInt();
         }
 
-        System.out.println(contador);
+        System.out.println(soma);
 
         sc.close();
     }
