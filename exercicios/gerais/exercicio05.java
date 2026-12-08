@@ -1,4 +1,4 @@
-package exercicios;
+package exercicios.gerais;
 
 import java.util.Locale;
 import java.util.Scanner;
